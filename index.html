@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuditTrail AI – Prove Work. Instantly.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141824;
+      --text: #e6e8ee;
+      --muted: #9aa0b3;
+      --accent: #5b7cfa;
+      --border: #22263a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #0b0d12, #0f1220);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 24px;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 120px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 32px;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 14px 28px;
+      background: var(--accent);
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 30px rgba(91,124,250,0.35);
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 40px rgba(91,124,250,0.45);
+    }
+
+    .section {
+      margin-top: 120px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .steps {
+      counter-reset: step;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 1.4rem;
+    }
+
+    .signup {
+      text-align: center;
+      margin-top: 120px;
+      background: linear-gradient(180deg, #141824, #101324);
+      padding: 80px 24px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+    }
+
+    input {
+      padding: 14px;
+      width: 100%;
+      max-width: 360px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0b0d12;
+      color: var(--text);
+      margin-bottom: 16px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: none;
+      background: var(--accent);
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <h1>Turn Everyday Work Into<br/>Audit-Ready Proof</h1>
+    <p>
+      Agencies lose trust and time because approvals and decisions are scattered across Jira,
+      Docs, and Slack. We automatically turn those actions into clean, verifiable audit trails.
+    </p>
+    <a href="#signup" class="cta">Join Early Access</a>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section container">
+    <h2>The Hidden Problem in Growing Agencies</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Client Audits</h3>
+        <p>
+          Clients ask “Who approved this?”  
+          You search Slack, Jira, emails — and send screenshots.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Internal Reviews</h3>
+        <p>
+          When projects fail, decisions are unclear.  
+          There’s no single source of truth.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Scaling Chaos</h3>
+        <p>
+          Manual explanations don’t scale as clients and teams grow.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="section container">
+    <h2>What We Do</h2>
+    <p>
+      We connect to your existing tools and quietly create an
+      audit-ready activity timeline — without changing how your team works.
+    </p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section container steps">
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div class="card step">
+        <h3>Connect Tools</h3>
+        <p>Connect Jira, Google Docs, Slack in minutes.</p>
+      </div>
+      <div class="card step">
+        <h3>Track Evidence</h3>
+        <p>We capture approvals, status changes, and key decisions.</p>
+      </div>
+      <div class="card step">
+        <h3>Generate Proof</h3>
+        <p>Create client-ready audit reports instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFFERENTIATION -->
+  <section class="section container">
+    <h2>Why We’re Different</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Not a Project Tool</h3>
+        <p>We don’t manage tasks. We prove they happened correctly.</p>
+      </div>
+      <div class="card">
+        <h3>No Spyware</h3>
+        <p>We track actions, not private content.</p>
+      </div>
+      <div class="card">
+        <h3>Built for Trust</h3>
+        <p>Readable for humans. Credible for clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP -->
+  <section id="signup" class="signup container">
+    <h2>Join Early Access</h2>
+    <p>
+      We’re onboarding a small group of agencies to shape this product.
+    </p>
+
+    <iframe
+    src="https://docs.google.com/forms/d/e/1FAIpQLSeQjt5vN84T1zGxQKzZZgd_ESelBVUh2r4m0xKFxwNb_8uzvA/viewform?embedded=true"
+    width="100%"
+    height="420"
+    frameborder="0"
+    marginheight="0"
+    marginwidth="0"
+  >
+    Loading…
+  </iframe>
+  </section>
+
+  <footer>
+    © 2026 • Built for agencies who value proof, not screenshots
+  </footer>
+
+</body>
+</html>
+
+
+
+
